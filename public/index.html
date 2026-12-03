@@ -7,7 +7,7 @@
 <meta name="description" content="Portfolio of Ritesh: networking and systems student building labs with Proxmox, pfSense, Docker and Nginx.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Ubuntu+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Ubuntu+Mono:wght@400;700&display=swap" rel="stylesheet">
 <style>
   :root {
     --bg: #060b08;
@@ -31,7 +31,7 @@
  
   /* hero: two terminals stacked */
   .hero { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; gap: 28px; padding: 48px 0; }
-  .term { width: 100%; overflow: hidden; background: #300a24; border: 1px solid #4a1d3d; border-radius: 12px; box-shadow: 0 20px 60px rgba(0,0,0,.6), 0 0 60px rgba(61,255,138,.06); }
+  .term { width: 100%; overflow: hidden; background: #300a24; border: 1px solid #4a1d3d; border-radius: 12px; box-shadow: 0 20px 60px rgba(0,0,0,.6), 0 0 60px rgba(103,225,210,.06); }
   .term-bar { position: relative; display: flex; align-items: center; justify-content: center; padding: 10px 14px; background: #2c2c2c; border-bottom: 1px solid #1a1a1a; color: #ddd; font-family: "Ubuntu Mono", monospace; font-size: 15px; }
   .term-bar .title { margin: 0; }
   .term-bar .wbtns { position: absolute; right: 12px; display: flex; gap: 8px; }
@@ -74,7 +74,7 @@
   .projects { display: grid; gap: 18px; }
   .project { scroll-margin-top: 24px; background: var(--panel); border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 8px; padding: 20px 22px; transition: border-color .2s, background .2s; }
   .project:hover { background: rgba(14, 30, 20, 0.9); border-color: var(--accent); }
-  .project:target { border-color: var(--accent); background: rgba(14, 30, 20, 0.95); box-shadow: 0 0 24px rgba(61,255,138,.15); }
+  .project:target { border-color: var(--accent); background: rgba(14, 30, 20, 0.95); box-shadow: 0 0 24px rgba(103,225,210,.15); }
   .project h3 { font-size: 18px; color: #eafff1; margin-bottom: 6px; }
   .project p { max-width: 72ch; }
   .tags { margin-top: 12px; color: var(--muted); font-size: 13px; }
@@ -114,38 +114,45 @@
   .sh-row { display: flex; align-items: baseline; }
   .sh-row .prompt { white-space: pre; }
   #sh-in { flex: 1; min-width: 0; background: transparent; border: 0; outline: 0; color: #fff; font: inherit; caret-color: #fff; }
+
+:root{--bg:#080f18;--panel:#101d29;--line:#293b4b;--text:#e9f1f6;--muted:#a6b7c8;--accent:#80f3d1;--accent-dim:#193c3b;--mono:"JetBrains Mono",monospace;--display:"Space Grotesk",sans-serif}
+body{font-family:Manrope,system-ui,sans-serif;background:radial-gradient(ellipse at 75% 5%,#13343c 0,transparent 34%),radial-gradient(ellipse at 0% 45%,#17243d 0,transparent 32%),#080f18;font-size:16px;line-height:1.75}#bg{opacity:.24;pointer-events:none}.wrap{max-width:1232px;padding:0 36px}.nav{position:sticky;top:0;z-index:5;background:#080f18e8;border-bottom:1px solid #ffffff12;backdrop-filter:blur(18px)}.nav-inner{max-width:1232px;margin:auto;padding:16px 36px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:700;color:var(--text);font-size:18px}.brand-mark{display:grid;place-items:center;display:block;background:#80f3d1;color:#080f18;padding:3px 10px;border-radius:9px;font-size:22px;line-height:1.4}.brand-mark span{color:#27786d}.brand-dot{color:var(--accent)}.nav-links{display:flex;gap:28px}.nav-links a{color:var(--muted);font-size:13px;font-weight:700}.nav-links a:hover{color:var(--accent)}.nav-cv{border:1px solid var(--line);border-radius:8px;padding:6px 14px;font-size:13px;font-weight:800}.skip{position:absolute;left:10px;top:-100px;z-index:20;background:#fff;color:#000;padding:8px}.skip:focus{top:8px}
+.hero{min-height:0;display:grid;grid-template-columns:1.03fr 1fr;align-items:center;gap:clamp(28px,5vw,70px);padding:90px 0 66px}.intro{animation:enter .8s ease both}.eyebrow,.section-kicker,.hero-meta,.topology-head,.topology-foot,.project-index{font:500 11px/1.6 var(--mono);letter-spacing:.09em;color:var(--accent)}.eyebrow{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.signal{width:8px;height:8px;background:var(--accent);border-radius:50%;box-shadow:0 0 14px #80f3d1;animation:pulse 2.5s infinite}.hello{margin-top:25px;color:var(--muted);font-size:17px;font-weight:600}.name{font-family:var(--display);font-size:clamp(58px,7.5vw,108px);letter-spacing:-.075em;line-height:.94;margin:8px 0 25px;color:var(--text)}.name span{color:var(--accent)}.hero-tagline{font-family:var(--display);font-size:clamp(25px,3vw,39px);font-weight:600;line-height:1.16;letter-spacing:-.035em}.hero-tagline span{color:var(--accent)}.role{font-size:16px;line-height:1.8;margin-top:20px;max-width:48ch}.cta{gap:12px;margin-top:30px}.btn,button.btn{font-family:Manrope,system-ui,sans-serif;font-size:14px;font-weight:800;border-radius:10px;padding:12px 19px;transition:transform .2s,background .2s,color .2s,border-color .2s}.btn:hover{transform:translateY(-2px)}.primary,.links button:first-child{background:var(--accent);color:#09221e}.primary span{margin-left:12px}.hero-meta{display:flex;gap:20px;flex-wrap:wrap;margin-top:38px;color:var(--muted);font-size:10px}.hero-side{display:grid;gap:18px;min-width:0;animation:enter .9s .12s ease both}.topology{background:linear-gradient(145deg,#122631,#0e1925);border:1px solid #36505d;border-radius:18px;padding:20px;box-shadow:0 20px 65px #0003}.topology-head,.topology-foot{display:flex;justify-content:space-between;gap:8px;font-size:10px}.tiny,.topology-foot{color:var(--muted)}.topology svg{width:100%;display:block;margin-top:16px}.packet{stroke:var(--accent);stroke-dasharray:5 30;animation:flow 3s linear infinite}.term,.shell.term{background:#0b141f;border:1px solid #344654;border-radius:16px;box-shadow:0 15px 40px #0003}.term-bar,.shell .term-bar{background:#152331;border-bottom:1px solid #293b4b;font-family:var(--mono);font-size:12px;padding:13px}.wbtns i,.shell .wbtns i.x{font-size:0;width:9px;height:9px;background:#5f7484}.wbtns i:nth-child(2){background:#e5b765}.wbtns i.x,.shell .wbtns i.x{background:#80f3d1}.shell .term-body{height:220px;font-family:var(--mono);font-size:12px;padding:15px;line-height:1.7}.shell .u,.shell .ku,.shell .k,.prompt .u,.ct .key{color:var(--accent)}.shell .dir,.prompt .p{color:#90baff}.shell .dim,.ct .dim{color:var(--muted)}.stack-strip{display:flex;align-items:center;justify-content:space-between;gap:22px;flex-wrap:wrap;padding:25px 0;border-block:1px solid var(--line);color:#bdcbd6}.stack-strip span{font:500 10px var(--mono);color:var(--accent);letter-spacing:.12em}.stack-strip strong{font-family:var(--display);font-size:19px;letter-spacing:-.03em}section{padding:94px 0 12px;scroll-margin-top:72px}h2{font-family:var(--display);font-size:clamp(34px,5vw,57px);letter-spacing:-.055em;line-height:1.12;margin:12px 0 29px;color:var(--text)}h2::before{content:none}.about p{max-width:82ch;color:var(--muted);font-size:17px;margin-bottom:16px}.skills{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.group,.project{background:linear-gradient(145deg,#142332,#0d1722);border:1px solid var(--line);border-radius:17px;padding:26px;transition:transform .25s,border-color .25s,box-shadow .25s}.group:hover,.project:hover{transform:translateY(-5px);border-color:#5da99a;background:linear-gradient(145deg,#19313b,#101e2a);box-shadow:0 16px 40px #0003}.group h3{font-family:var(--display);font-size:22px;color:var(--text);text-transform:capitalize;margin-bottom:18px}.chips li{background:#1b2d3b;color:#d2e0e8;border-color:#344654;border-radius:7px;font-size:12px;padding:5px 10px}.projects{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.project{display:flex;flex-direction:column;min-height:270px;scroll-margin-top:90px}.project-index{display:flex;justify-content:space-between;margin-bottom:24px}.project-index span{font-size:21px}.project h3{font-family:var(--display);font-size:25px;line-height:1.25;letter-spacing:-.035em;color:var(--text);margin-bottom:14px}.project p{color:var(--muted);font-size:14px}.project .tags{font:500 11px/1.8 var(--mono);color:var(--accent);border-top:1px solid var(--line);padding-top:16px;margin-top:auto}.project p:not(.tags){padding-bottom:24px}.contact>p{font-size:16px}.ct{max-width:780px}.ct .term-body{font-family:var(--mono);font-size:13px;min-height:155px}.act{color:var(--accent);border-color:var(--accent)}footer{border-top:1px solid var(--line);margin-top:75px;padding:28px 20px}.reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}.reveal.visible{opacity:1;transform:none}@keyframes enter{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}@keyframes flow{to{stroke-dashoffset:-70}}@keyframes pulse{50%{box-shadow:0 0 3px #80f3d1}}
+@media(max-width:850px){.hero{grid-template-columns:1fr;padding:62px 0 40px}.hero-side{grid-template-columns:1fr 1fr;align-items:stretch}.topology{padding:14px}.shell .term-body{height:240px}.skills{grid-template-columns:1fr}.nav-links{gap:15px}.name{font-size:clamp(64px,12vw,100px)}}@media(max-width:600px){.wrap,.nav-inner{padding-left:20px;padding-right:20px}.nav-inner{flex-wrap:wrap;gap:10px;padding-top:10px;padding-bottom:10px}.nav-links{order:3;width:100%;justify-content:space-between;gap:8px}.brand{font-size:15px}.hero{padding-top:45px}.hero-side,.projects{grid-template-columns:1fr}.name{font-size:clamp(54px,13vw,76px)}.topology-head,.topology-foot{font-size:9px}.stack-strip{justify-content:flex-start;gap:16px}.stack-strip span{width:100%}.stack-strip strong{font-size:16px}section{padding-top:65px;scroll-margin-top:105px}.group,.project{padding:20px}.hero-meta{gap:12px}.shell .term-body{height:235px}.ct .term-body{padding:14px}.eyebrow{font-size:10px}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+
 </style>
-</head>
+
+<style>
+#read-progress{position:fixed;top:0;left:0;height:3px;width:0;background:#80f3d1;z-index:999;box-shadow:0 0 16px #80f3d1}.advanced-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}.advanced-panel{background:linear-gradient(145deg,#142832aa,#0b1722ee);border:1px solid #304854;border-radius:20px;padding:26px;min-width:0;position:relative;overflow:hidden}.advanced-panel h3{font-family:Space Grotesk,sans-serif;font-size:23px;margin:10px 0}.advanced-panel p{color:#a6b7c8;font-size:14px;line-height:1.7}.micro{font:11px JetBrains Mono,monospace;letter-spacing:1.3px;color:#80f3d1}.metric-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:22px 0}.metric{border:1px solid #29434e;background:#09151e;border-radius:12px;padding:14px;overflow-wrap:anywhere}.metric strong{display:block;font-family:Space Grotesk,sans-serif;font-size:clamp(17px,2.5vw,29px);color:#f0faf9;line-height:1.3}.metric small{font:10px JetBrains Mono,monospace;color:#9cb5c4}.spark{height:72px;width:100%;display:block}.lab-nodes{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}.lab-node{padding:15px;border:1px solid #41646f;border-radius:12px;background:#102b35;font:12px JetBrains Mono,monospace;color:#80f3d1}.lab-node.down{color:#ff9b9b;border-color:#b85c67;background:#321c29}.lab-router{border:1px solid #41646f;border-radius:12px;text-align:center;padding:12px;margin-top:18px;color:#d7eeef;font:12px JetBrains Mono,monospace}.lab-wire{height:26px;width:50%;border:1px solid #41646f;border-bottom:0;margin:auto;position:relative}.lab-wire:after{content:'';position:absolute;width:6px;height:6px;background:#80f3d1;border-radius:100%;top:-3px;animation:flow 2s linear infinite}@keyframes flow{from{left:0}to{left:100%}}.lab-actions{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}.lab-actions button,.filter-bar button,.pipeline-run{border:1px solid #41646f;background:#142833;color:#e2f4f4;border-radius:9px;padding:9px 13px;font:600 12px Manrope,sans-serif;cursor:pointer}.lab-actions button:hover,.filter-bar button:hover,.pipeline-run:hover,.filter-bar button[aria-pressed=true]{background:#80f3d1;color:#09221e}.pipeline{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:25px 0}.pipe-step{border:1px solid #304854;border-radius:14px;padding:16px 12px;min-width:0;background:#0d1c27;transition:background .3s,border-color .3s}.pipe-step b{display:block;font:600 15px Manrope,sans-serif;margin:9px 0;color:#e9f1f6}.pipe-step small{font:10px JetBrains Mono,monospace;color:#9cb5c4}.pipe-step.active{border-color:#80f3d1;background:#193e40}.pipe-step.done{border-color:#4c9885}.filter-bar{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}.project[hidden]{display:none!important}.project .project-visual{height:100px;margin:15px 0 20px;border:1px solid #304854;border-radius:12px;background:radial-gradient(ellipse at 50% 100%,#1c454b,#0a1722);display:flex;align-items:center;justify-content:center;gap:8px;overflow:hidden}.project-visual span{font:11px JetBrains Mono,monospace;color:#b7f3e5;border:1px solid #41646f;padding:8px;border-radius:6px}.project-visual i{height:1px;width:18px;background:#80f3d1;box-shadow:0 0 7px #80f3d1}.advanced-note{font:11px JetBrains Mono,monospace!important;color:#9cb5c4!important}.back-top{position:fixed;right:20px;bottom:20px;z-index:50;border:1px solid #41646f;background:#102b35;color:#80f3d1;border-radius:50%;width:44px;height:44px;display:grid;place-items:center;text-decoration:none!important;box-shadow:0 8px 25px #0006}.nav-links a.current{color:#80f3d1!important}.advanced-panel:before{content:'';position:absolute;top:0;left:10%;right:10%;height:1px;background:linear-gradient(90deg,transparent,#80f3d1,transparent)}@media(max-width:720px){.advanced-grid{grid-template-columns:1fr}.pipeline{grid-template-columns:repeat(2,1fr)}.advanced-panel{padding:18px}.project-visual span{font-size:9px;padding:6px}}@media(prefers-reduced-motion:reduce){.lab-wire:after{animation:none}.pipe-step{transition:none}}
+</style>
+<style>
+/* Experience layer */
+:root{--accent:#8bf7df;--text:#eff5ff;--muted:#a7b8ca;--line:#263c50;--bg:#080e1b} body{background:radial-gradient(ellipse at 75% 5%,#192c4b 0%,transparent 42%),#080e1b} .wrap{max-width:1240px} .hero .name{letter-spacing:-.075em;line-height:.94} .hero .hero-tagline{letter-spacing:-.045em} section h2{letter-spacing:-.045em} .experience-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}.experience-card{position:relative;overflow:hidden;border:1px solid #31475d;background:linear-gradient(145deg,#17283c,#0b1524);border-radius:18px;padding:24px;transition:transform .25s,border-color .25s}.experience-card:hover{transform:translateY(-5px);border-color:#8bf7df}.experience-card h3{font-family:Space Grotesk,sans-serif;font-size:23px;margin:12px 0}.experience-card p{font-size:14px;color:#a7b8ca}.experience-card .big{font:600 42px Space Grotesk,sans-serif;color:#8bf7df;letter-spacing:-.06em}.experience-card button,.palette button,.experience-card input{font:inherit;color:inherit;background:#102233;border:1px solid #426278;border-radius:9px;padding:9px 12px}.experience-card button{cursor:pointer}.experience-card input{width:100%;margin:12px 0}.experience-card button:hover,.palette button:hover{border-color:#8bf7df}.experience-card output{display:block;margin:12px 0;color:#8bf7df;overflow-wrap:anywhere}.palette{margin:auto;width:min(520px,92vw);padding:24px;background:#101c2e;color:#eff5ff;border:1px solid #47667d;border-radius:20px;box-shadow:0 30px 100px #0009}.palette::backdrop{background:#020712bd;backdrop-filter:blur(8px)}.palette input{width:100%;font:inherit;padding:12px;background:#080f1b;border:1px solid #426278;border-radius:10px;color:white;margin:12px 0}.palette a{display:block;padding:10px;border-radius:8px;color:#eff5ff}.palette a[hidden]{display:none}.palette a:hover{background:#22394b}.quick-launch{position:fixed;bottom:24px;left:24px;z-index:20;background:#122538;border:1px solid #45687b;color:#c9f9ef;border-radius:12px;padding:10px 15px;font:600 13px Manrope,sans-serif;cursor:pointer;box-shadow:0 8px 24px #0005}.experience-card .micro{color:#8bf7df}.packet-flow{height:4px;background:#293d50;border-radius:8px;margin:20px 0;overflow:hidden}.packet-flow:after{content:'';display:block;width:30%;height:100%;background:linear-gradient(90deg,transparent,#8bf7df,transparent);animation:flow 2.5s linear infinite}@keyframes flow{from{transform:translateX(-100%)}to{transform:translateX(440%)}}@media(max-width:850px){.experience-grid{grid-template-columns:1fr}.quick-launch{bottom:12px;left:12px}}@media(prefers-reduced-motion:reduce){.packet-flow:after{animation:none}.experience-card{transition:none}}
+</style><style>.health-card{grid-column:span 2}.health-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}#health-state{font-size:.78rem;color:var(--accent)}.health-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0}.health-metric{background:#0b1724;border:1px solid #31475d;border-radius:12px;padding:15px;min-width:0}.health-metric span{display:block;font-size:.75rem;color:var(--muted)}.health-metric strong{display:block;font-size:clamp(1rem,2vw,1.65rem);color:var(--text);margin:8px 0;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}.health-metric progress{width:100%;height:7px;accent-color:var(--accent)}#health-detail{font-size:.8rem}@media(max-width:900px){.health-card{grid-column:1/-1}}@media(max-width:520px){.health-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}</style></head>
 <body>
+<div id="read-progress" aria-hidden="true"></div><a class="back-top" href="#top" aria-label="Back to top">↑</a>
 <canvas id="bg" aria-hidden="true"></canvas>
+<a class="skip" href="#top">Skip to content</a>
+<nav class="nav" aria-label="Main navigation"><div class="nav-inner"><a class="brand" href="#top"><span class="brand-mark">R<span>.</span></span> <span>ritesh<span class="brand-dot">.</span>shrestha</span></a><div class="nav-links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#toolbox">Tools</a><a href="#contact">Contact</a></div><a class="nav-cv" href="Ritesh_Shrestha_CV.pdf" download>CV ↗</a></div></nav>
  
 <main class="wrap" id="top">
   <header class="hero">
-    <div class="term">
-      <div class="term-bar"><span class="title">ritesh@portfolio: ~</span><span class="wbtns" aria-hidden="true"><i>–</i><i>▢</i><i class="x">✕</i></span></div>
-      <div class="term-body" id="term">
-        <div class="line"><span class="prompt"><b class="u">ritesh@portfolio</b>:<b class="p">~</b>$ </span><span id="cmd1"></span></div>
-        <div id="who" hidden>
-          <h1 class="name">Ritesh Shrestha</h1>
-          <p class="role">Networking/System student. I build and test infrastructure labs with vsphere, Proxmox, pfSense, Docker and Zabbix.</p>
-        </div>
-        <div class="line" style="margin-top:22px"><span class="prompt"><b class="u">ritesh@portfolio</b>:<b class="p">~</b>$ </span><span id="cmd2"></span><span class="cursor" id="cur"></span></div>
-        <div id="ctaBox" hidden>
-          <div class="ls">
-            <a href="#project-1">load-balancer/</a>
-            <a href="#project-2">packet-tracer/</a>
-            <a href="#project-3">networking/</a>
-            <a href="#project-4">Workflow_automation/</a>
-          </div>
-          <div class="cta">
-            <a class="btn" href="#projects">View projects</a>
-            <a class="btn ghost" href="#contact">Get in touch</a>
-            <a class="btn ghost" href="Ritesh_Shrestha_CV.pdf" download="Ritesh_Shrestha_CV.pdf">Download CV (PDF)</a>
-          </div>
-        </div>
-      </div>
+    <div class="intro">
+      <div class="eyebrow"><span class="signal"></span> NETWORKING / SYSTEMS / INFRASTRUCTURE</div>
+      <p class="hello">Hello, I'm</p>
+      <h1 class="name">Ritesh<br>Shrestha<span>.</span></h1>
+      <p class="hero-tagline">Building reliable<br><span>digital infrastructure.</span></p>
+      <p class="role">Networking and systems student. I build, break and improve infrastructure labs with vSphere, Proxmox, pfSense, Docker and Zabbix.</p>
+      <div class="cta"><a class="btn primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a><a class="btn ghost" href="#contact">Get in touch</a></div>
+      <div class="hero-meta"><span>01 / HANDS-ON LABS</span><span>02 / ALWAYS LEARNING</span></div>
     </div>
- 
+    <div class="hero-side">
+      <div class="topology"><div class="topology-head"><span>INFRASTRUCTURE LAB</span><span class="tiny">01 — TOPOLOGY</span></div>
+      <svg viewBox="0 0 420 230" role="img" aria-label="Illustrative lab network: pfSense firewall connects to Nginx, two application servers and monitoring"><defs><linearGradient id="nodefill" x2="0" y2="1"><stop stop-color="#173a44"/><stop offset="1" stop-color="#10232e"/></linearGradient></defs>
+      <g fill="none" stroke="#365965" stroke-width="1.5"><path d="M210 49V74M210 112V130H82V153M210 130H338V153M210 130V153"/><path class="packet" d="M210 49V74M210 112V130H82V153M210 130H338V153M210 130V153"/></g>
+      <g fill="url(#nodefill)" stroke="#41646f"><rect x="142" y="10" width="136" height="39" rx="9"/><rect x="142" y="74" width="136" height="38" rx="9"/><rect x="22" y="153" width="120" height="45" rx="9"/><rect x="150" y="153" width="120" height="45" rx="9"/><rect x="278" y="153" width="120" height="45" rx="9"/></g>
+      <g fill="#e6f3f4" font-size="12" font-family="JetBrains Mono, monospace" text-anchor="middle"><text x="210" y="34">pfSense</text><text x="210" y="97">Nginx / Docker</text><text x="82" y="180">App server 01</text><text x="210" y="180">App server 02</text><text x="338" y="180">Monitoring</text></g><g fill="#80f3d1"><circle cx="154" cy="21" r="3"/><circle cx="154" cy="85" r="3"/><circle cx="34" cy="164" r="3"/><circle cx="162" cy="164" r="3"/><circle cx="290" cy="164" r="3"/></g></svg>
+      <div class="topology-foot"><span>PROXMOX · PRIVATE NETWORK</span><span>LAB DIAGRAM</span></div></div>
     <!-- interactive Kali terminal -->
     <div class="term shell">
       <div class="term-bar"><span class="title" id="sh-title">ritesh@kali: ~</span><span class="wbtns" aria-hidden="true"><i>–</i><i>▢</i><i class="x">✕</i></span></div>
@@ -155,17 +162,19 @@
         <div class="sh-row"><span class="prompt" id="sh-prompt"></span><input id="sh-in" type="text" aria-label="Terminal input" spellcheck="false" autocomplete="off" autocapitalize="off" autocorrect="off"></div>
       </div>
     </div>
+    </div>
   </header>
+  <div class="stack-strip"><span>MY TOOLKIT</span><strong>Proxmox</strong><strong>pfSense</strong><strong>Docker</strong><strong>Nginx</strong><strong>Zabbix</strong><strong>Grafana</strong></div>
  
   <section id="about" class="about">
-    <h2>cat about.txt</h2>
+    <div class="section-kicker">01 / ABOUT ME</div><h2>Curiosity meets infrastructure.</h2>
     <p>I'm a networking and systems student focused on hands-on infrastructure labs, including routing, NAT, firewalls, and network monitoring. I learn by building real environments, then deliberately breaking them to understand how and why they fail.</p>
     <p>My current lab runs on Proxmox and includes a pfSense firewall, segmented private application servers, an Nginx load balancer in Docker, and a monitoring stack built on Zabbix, Grafana, and Checkmk with email alerting. I'm now learning shell scripting and CI/CD to make these environments repeatable and automated.</p>
     <p>Outside of tech, I play guitars and build home recording setups.</p>
   </section>
  
   <section id="skills">
-    <h2>ls skills/</h2>
+    <div class="section-kicker">02 / TECHNICAL SKILLS</div><h2>Tools of the trade.</h2>
     <div class="skills">
       <div class="group"><h3>networking</h3><ul class="chips"><li>Routing</li><li>OSPF</li><li>NAT</li><li>VLANs</li><li>DHCP</li><li>ACLs</li><li>Firewall rules</li><li>Packet Tracer</li></ul></div>
       <div class="group"><h3>systems</h3><ul class="chips"><li>Linux servers</li><li>Proxmox</li><li>VMware Fusion</li><li>Bash (learning)</li></ul></div>
@@ -174,24 +183,24 @@
   </section>
  
   <section id="projects">
-    <h2>ls projects/</h2>
-    <div class="projects">
-      <article class="project" id="project-1">
+    <div class="section-kicker">03 / SELECTED WORK</div><h2>Learning by building.</h2>
+    <div class="filter-bar" aria-label="Filter projects"><button data-filter="all" aria-pressed="true">All projects</button><button data-filter="network" aria-pressed="false">Networking</button><button data-filter="monitor" aria-pressed="false">Monitoring</button><button data-filter="automation" aria-pressed="false">Automation</button></div><div class="projects">
+      <article class="project" id="project-1" data-category="network"><div class="project-index">LAB / 01 <span aria-hidden="true">↗</span></div><div class="project-visual" aria-hidden="true"><span>Firewall</span><i></i><span>Nginx</span><i></i><span>Apps</span></div>
         <h3>Load-balanced web hosting lab</h3>
         <p>Two app servers behind an Nginx reverse proxy running in Docker, on private networks behind pfSense. The proxy skips a failed server and keeps the site up.</p>
         <p class="tags">Proxmox, pfSense, Nginx, Docker</p>
       </article>
-      <article class="project" id="project-2">
+      <article class="project" id="project-2" data-category="network"><div class="project-index">LAB / 02 <span aria-hidden="true">↗</span></div><div class="project-visual" aria-hidden="true"><span>VLAN</span><i></i><span>Router</span><i></i><span>LAN</span></div>
         <h3>Enterprise Network Scenarios in Cisco Packet Tracer</h3>
         <p>Designed and simulated multiple real-world networking scenarios in Packet Tracer, covering the configurations used in day-to-day network administration, from VLAN segmentation and inter-VLAN routing to DHCP, NAT, ACLs, and dynamic routing.</p>
         <p class="tags">Cisco Packet Tracer, VLANs, Inter-VLAN Routing, DHCP, NAT, ACLs, OSPF</p>
       </article>
-      <article class="project" id="project-3">
+      <article class="project" id="project-3" data-category="monitor"><div class="project-index">LAB / 03 <span aria-hidden="true">↗</span></div><div class="project-visual" aria-hidden="true"><span>Metrics</span><i></i><span>Zabbix</span><i></i><span>Alerts</span></div>
         <h3>Network Monitoring with Zabbix, Grafana &amp; Checkmk</h3>
         <p>Deployed Zabbix servers across multiple VMs to monitor the proxy, application servers, and firewall. Built a mail service and integrated it with monitoring, so whenever a service goes down an alert email lands in my inbox. Also set up Grafana for visual dashboards and Checkmk as an additional monitoring platform.</p>
         <p class="tags">Zabbix, Grafana, Checkmk, Linux, Email Alerting, SMTP</p>
       </article>
-      <article class="project" id="project-4">
+      <article class="project" id="project-4" data-category="automation"><div class="project-index">LAB / 04 <span aria-hidden="true">↗</span></div><div class="project-visual" aria-hidden="true"><span>Git</span><i></i><span>Actions</span><i></i><span>Docker</span></div>
         <h3>Automation Scripts &amp; CI/CD Pipeline</h3>
         <p>Built a CI/CD pipeline where every git push builds a Docker image, tags it with the commit ID and prepares it for a rolling deploy with rollback. Also wrote a visitor-tracking script that logs each visitor to this website, capturing their public IP address, approximate coordinates, ISP and other network details.</p>
         <p class="tags">CI/CD Pipeline, GitHub Actions, Docker Hub, Bash, Visitor Logging</p>
@@ -199,8 +208,12 @@
     </div>
   </section>
  
+<section id="toolbox"><div class="section-kicker">04 / ENGINEERING TOOLBOX</div><h2>Think like an engineer.</h2><p>Explore subnet planning and live infrastructure health.</p><div class="experience-grid">
+<article class="experience-card"><span class="micro">01 / NETWORK CALCULATOR</span><h3>IPv4 subnet planner</h3><p>Calculate network boundaries and usable addresses from CIDR notation.</p><label for="cidr">IPv4 / prefix</label><input id="cidr" value="192.168.10.25/24" spellcheck="false"><button id="calc" type="button">Calculate subnet</button><output id="subnet-result" aria-live="polite"></output></article>
+<article class="experience-card health-card"><div class="health-head"><span class="micro">02 / LIVE INFRASTRUCTURE</span><span id="health-state" role="status">Connecting…</span></div><h3>Server health</h3><p>Ubuntu VPS · live resource readings from the application backend.</p><div class="health-grid">
+<div class="health-metric"><span>System uptime</span><strong id="health-uptime">—</strong></div><div class="health-metric"><span>CPU usage</span><strong id="health-cpu">—</strong><progress id="bar-cpu" max="100" value="0" aria-label="CPU usage"></progress></div><div class="health-metric"><span>Memory usage</span><strong id="health-memory">—</strong><progress id="bar-memory" max="100" value="0" aria-label="Memory usage"></progress></div><div class="health-metric"><span>Storage usage</span><strong id="health-disk">—</strong><progress id="bar-disk" max="100" value="0" aria-label="Storage usage"></progress></div><div class="health-metric"><span>Load average · 1 min</span><strong id="health-load">—</strong></div><div class="health-metric"><span>Application uptime</span><strong id="health-app">—</strong></div></div><p id="health-detail" aria-live="polite">Waiting for server data.</p><button id="health-refresh" type="button">Refresh metrics</button></article></div></section>
   <section id="contact" class="contact">
-    <h2>./contact.sh</h2>
+    <div class="section-kicker">06 / CONTACT</div><h2>Let’s connect.</h2>
     <p>Want to talk networking, labs or a project? Click an option and the terminal will show it.</p>
     <div class="links">
       <button type="button" class="btn" data-key="email">Email me</button>
@@ -231,24 +244,6 @@
     github:   { label: 'github',   cmd: 'cat github.txt',   value: 'https://github.com/Riteshstha',       href: 'https://github.com/Riteshstha', openText: 'open' },
     linkedin: { label: 'linkedin', cmd: 'cat linkedin.txt', value: 'https://www.linkedin.com/in/ritesh-shrestha', href: 'https://www.linkedin.com/in/ritesh-shrestha', openText: 'open' }
   };
- 
-  /* ---- hero terminal typing ---- */
-  (function () {
-    var c1 = document.getElementById('cmd1'), c2 = document.getElementById('cmd2');
-    var who = document.getElementById('who'), cta = document.getElementById('ctaBox');
-    function type(el, text, speed, done) {
-      if (reduce) { el.textContent = text; return done(); }
-      var i = 0;
-      (function tick() {
-        el.textContent = text.slice(0, ++i);
-        if (i < text.length) setTimeout(tick, speed); else setTimeout(done, 350);
-      })();
-    }
-    type(c1, 'whoami', 90, function () {
-      who.hidden = false;
-      type(c2, 'ls projects/', 80, function () { cta.hidden = false; });
-    });
-  })();
  
   /* ---- contact terminal: line-by-line output with copy buttons ---- */
   (function () {
@@ -654,6 +649,11 @@
     row('<span class="dim">Try: cat about.txt, cat contact.txt, cd projects, ls -a, neofetch</span>');
   })();
  
+  /* Progressive scroll reveals: content stays visible without JavaScript. */
+  if (!reduce && 'IntersectionObserver' in window) {
+    var observer = new IntersectionObserver(function(entries) { entries.forEach(function(entry) { if(entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); } }); }, {threshold: 0.08});
+    document.querySelectorAll('main section, .stack-strip').forEach(function(el) { el.classList.add('reveal'); observer.observe(el); });
+  }
   /* ---- particle network background ---- */
   (function () {
     var canvas = document.getElementById('bg'), ctx = canvas.getContext('2d');
@@ -665,7 +665,7 @@
       w = window.innerWidth; h = window.innerHeight;
       canvas.width = w * dpr; canvas.height = h * dpr;
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      var n = Math.min(110, Math.floor((w * h) / 14000));
+      var n = Math.min(55, Math.floor((w * h) / 14000));
       pts = [];
       for (var i = 0; i < n; i++) {
         pts.push({ x: Math.random() * w, y: Math.random() * h,
@@ -685,19 +685,19 @@
         }
         ctx.beginPath();
         ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-        ctx.fillStyle = 'rgba(61,255,138,0.75)';
+        ctx.fillStyle = 'rgba(103,225,210,0.75)';
         ctx.fill();
         for (var j = i + 1; j < pts.length; j++) {
           var q = pts[j], dx = p.x - q.x, dy = p.y - q.y, d = Math.sqrt(dx * dx + dy * dy);
           if (d < LINK) {
-            ctx.strokeStyle = 'rgba(61,255,138,' + (0.22 * (1 - d / LINK)) + ')';
+            ctx.strokeStyle = 'rgba(103,225,210,' + (0.22 * (1 - d / LINK)) + ')';
             ctx.lineWidth = 1;
             ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(q.x, q.y); ctx.stroke();
           }
         }
         var mx = p.x - mouse.x, my = p.y - mouse.y, md = Math.sqrt(mx * mx + my * my);
         if (md < MOUSE_LINK) {
-          ctx.strokeStyle = 'rgba(61,255,138,' + (0.5 * (1 - md / MOUSE_LINK)) + ')';
+          ctx.strokeStyle = 'rgba(103,225,210,' + (0.5 * (1 - md / MOUSE_LINK)) + ')';
           ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(mouse.x, mouse.y); ctx.stroke();
         }
       }
@@ -710,6 +710,9 @@
     size(); frame();
   })();
 </script>
-</body>
+<script>
+(()=>{const $=id=>document.getElementById(id);document.querySelectorAll('[data-filter]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-filter]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));document.querySelectorAll('.project[data-category]').forEach(p=>p.hidden=b.dataset.filter!=='all'&&p.dataset.category!==b.dataset.filter)});function scroll(){const max=document.documentElement.scrollHeight-innerHeight;$('read-progress').style.width=(max>0?scrollY/max*100:0)+'%';let active='';document.querySelectorAll('main section[id]').forEach(s=>{if(s.getBoundingClientRect().top<innerHeight*.35)active=s.id});document.querySelectorAll('.nav-links a').forEach(a=>a.classList.toggle('current',a.hash==='#'+active))}addEventListener('scroll',scroll,{passive:true});scroll();})();
+</script>
+<button class="quick-launch" id="quick-open" type="button">⌘ / Ctrl K · Quick navigation</button><dialog class="palette" id="quick-palette" aria-label="Quick navigation"><button id="quick-close" type="button">Close ×</button><input id="quick-query" placeholder="Find a section…" aria-label="Find a section"><a href="#top">Home</a><a href="#about">About</a><a href="#skills">Technical skills</a><a href="#projects">Projects</a><a href="#toolbox">Engineering toolbox</a><a href="#contact">Contact</a></dialog><script>(()=>{const $=id=>document.getElementById(id);function calc(){const m=$('cidr').value.trim().match(/^(\d{1,3})\.(\d{1,3})\.(\d{1,3})\.(\d{1,3})\/(\d{1,2})$/);if(!m||m.slice(1,5).some(x=>+x>255)||+m[5]>32){$('subnet-result').textContent='Enter a valid IPv4 CIDR, e.g. 192.168.1.10/24';return}const p=+m[5],ip=m.slice(1,5).reduce((a,b)=>a*256+ +b,0),size=2**(32-p),net=Math.floor(ip/size)*size,end=net+size-1,fmt=n=>[24,16,8,0].map(k=>Math.floor(n/2**k)%256).join('.');$('subnet-result').textContent=`Network: ${fmt(net)}/${p} · Last: ${fmt(end)} · Usable addresses: ${p>=31?size:size-2}`;}$('calc').onclick=calc;calc();const d=$('quick-palette'),q=$('quick-query');function open(){if(!d.open){d.showModal();q.value='';q.dispatchEvent(new Event('input'));q.focus()}}$('quick-open').onclick=open;$('quick-close').onclick=()=>d.close();addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();open()}});q.oninput=()=>d.querySelectorAll('a').forEach(a=>a.hidden=!a.textContent.toLowerCase().includes(q.value.toLowerCase()));d.querySelectorAll('a').forEach(a=>a.onclick=()=>d.close());})();</script><script>(()=>{const $=id=>document.getElementById(id);const duration=n=>Number.isFinite(n)?`${Math.floor(n/86400)}d ${Math.floor(n%86400/3600)}h ${Math.floor(n%3600/60)}m`:'—';let busy=false;async function refresh(){if(busy)return;busy=true;try{if(location.protocol==='file:')throw Error('Open the deployed website to see live readings.');const r=await fetch('/api/health',{cache:'no-store',signal:AbortSignal.timeout(5000)});if(!r.ok)throw Error('Health endpoint unavailable');const d=await r.json();if(!Number.isFinite(d.systemUptime))throw Error('Invalid health response');$('health-uptime').textContent=duration(d.systemUptime);$('health-app').textContent=duration(d.appUptime);$('health-load').textContent=Number.isFinite(d.load)?d.load.toFixed(2):'—';for(const k of ['cpu','memory','disk']){const v=d[k];$('health-'+k).textContent=Number.isFinite(v)?v.toFixed(1)+'%':'—';$('bar-'+k).value=Number.isFinite(v)?v:0;}$('health-state').textContent='● Live';$('health-detail').textContent='Updated '+new Date().toLocaleTimeString()+' · refreshes every 15 seconds · storage is container filesystem';}catch(e){$('health-state').textContent='Unavailable';$('health-detail').textContent=e.message;for(const k of ['uptime','app','load','cpu','memory','disk'])$('health-'+k).textContent='—';for(const k of ['cpu','memory','disk'])$('bar-'+k).value=0;}finally{busy=false}}$('health-refresh').onclick=refresh;refresh();setInterval(()=>{if(!document.hidden)refresh()},15000)})();</script></body>
 </html>
  
